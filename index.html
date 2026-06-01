@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Veda Restaurant — A Michelin-star caliber premium dining experience. Indulge in exquisite gourmet creations, warm hospitality, and luxurious ambience. Book your table online.">
+    <title>Veda Restaurant — Where Great Food Meets Great Experiences | Fine Dining</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ========== PRELOADER SCREEN ========== -->
+    <div id="preloader" role="dialog" aria-modal="true" aria-label="Loading Veda Restaurant Experience">
+        <div class="preloader-logo">VEDA<span>.</span></div>
+        <div class="preloader-spinner" aria-hidden="true"></div>
+    </div>
+
+    <!-- ========== SCROLL PROGRESS BAR ========== -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ========== NAVIGATION HEADER ========== -->
+    <header class="navbar" id="header" role="banner">
+        <div class="container nav-container">
+            <a href="#hero" class="logo-link" aria-label="Veda Restaurant Home">
+                <div class="nav-logo">
+                    <svg width="45" height="45" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <polygon points="50,10 90,85 10,85" fill="none" stroke="#D4AF37" stroke-width="4"/>
+                        <polygon points="50,30 80,80 20,80" fill="#D4AF37" opacity="0.3"/>
+                        <text x="50" y="73" font-size="28" font-weight="900" font-family="'Playfair Display', serif" fill="#FFFFFF" text-anchor="middle">V</text>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="logo-text">VEDA<span>.</span></h1>
+                    <div class="logo-subtitle">Haute Cuisine</div>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu" role="navigation" aria-label="Main Navigation">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#signature" class="nav-link">Signature</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#reservation" class="nav-link">Reserve</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions" style="display: flex; align-items: center; gap: 15px;">
+                <!-- Luxury Interactive Shopping Cart Trigger Button -->
+                <button class="cart-nav-btn" id="cartNavBtn" aria-label="Open shopping cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <a href="#reservation" class="btn btn-primary btn-nav" style="padding: 10px 24px; font-size: 0.75rem;">Book Table</a>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main role="main">
+        <!-- ========== HERO SECTION ========== -->
+        <section id="hero" class="hero" aria-label="Welcome Banner">
+            <div class="hero-bg-wrapper">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=80" alt="Cinematic fine dining table setup" class="hero-bg-image" loading="eager">
+                <div class="hero-overlay-dark"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-award"></i> Award-Winning Fine Dining
+                    </div>
+                    <h2 class="hero-title">Where Great Food Meets <span>Great Experiences.</span></h2>
+                    <p class="hero-subtitle">Indulge in delicious masterpieces, celebrate with warm hospitality, and create unforgettable memories with family and friends at our Michelin-star standard venue.</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary"><i class="fa-solid fa-utensils"></i> View Menu</a>
+                        <a href="#reservation" class="btn btn-secondary"><i class="fa-regular fa-calendar-check"></i> Reserve Table</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})" role="button" aria-label="Scroll down to About Us section">
+                <span>Discover More</span>
+                <div class="scroll-indicator-mouse">
+                    <div class="scroll-indicator-wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT US SECTION ========== -->
+        <section id="about" class="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-wrapper">
+                    <!-- Left Copy Content -->
+                    <div class="about-content-left reveal-on-scroll">
+                        <h2 class="about-title" id="about-title">Welcome to <span>Veda Restaurant</span></h2>
+                        <p class="about-highlight-text">At Veda, dining is an artistic journey curated with immense passion, exquisite flavor, and sophisticated hospitality.</p>
+                        <p class="about-body-text">Every single plate represents a refined blend of premium, daily-sourced ingredients and legendary culinary craftsmanship. We elevate fine dining into a multi-sensory celebratory experience designed to foster beautiful moments with those dearest to you.</p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-box">
+                                <div class="highlight-box-icon" aria-hidden="true"><i class="fa-solid fa-leaf"></i></div>
+                                <div>
+                                    <h3 class="highlight-box-title">Fresh Ingredients</h3>
+                                    <p class="highlight-box-desc">Sourced exclusively from premium, sustainable organic local farms daily.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-box">
+                                <div class="highlight-box-icon" aria-hidden="true"><i class="fa-solid fa-kitchen-set"></i></div>
+                                <div>
+                                    <h3 class="highlight-box-title">Exceptional Taste</h3>
+                                    <p class="highlight-box-desc">Gastronomic masterworks crafted to surprise and excite your refined palate.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-box">
+                                <div class="highlight-box-icon" aria-hidden="true"><i class="fa-solid fa-champagne-glasses"></i></div>
+                                <div>
+                                    <h3 class="highlight-box-title">Family-Friendly Ambience</h3>
+                                    <p class="highlight-box-desc">A spacious, luxurious, yet warm environment accommodating all generations.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-box">
+                                <div class="highlight-box-icon" aria-hidden="true"><i class="fa-solid fa-bell"></i></div>
+                                <div>
+                                    <h3 class="highlight-box-title">Quality Service</h3>
+                                    <p class="highlight-box-desc">Highly attentive, intuitive Michelin-caliber service tailored around you.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Stats Block -->
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="15">0</div>
+                                <div class="stat-label">Years of Grace</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="32">0</div>
+                                <div class="stat-label">Master Chefs</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="150">0</div>
+                                <div class="stat-label">K+ Happy Guests</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Portrait Overlap Visual -->
+                    <div class="about-visuals reveal-on-scroll">
+                        <div class="image-back-frame"></div>
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80" alt="Executive Chef preparing premium culinary dish" class="about-main-image">
+                        <div class="about-badge" aria-hidden="true">
+                            <div class="about-badge-icon"><i class="fa-solid fa-star"></i></div>
+                            <div class="about-badge-text">Est. 2011<br>Veda Luxury</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SIGNATURE DISHES SECTION ========== -->
+        <section id="signature" class="signature" aria-labelledby="signature-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Chef's Masterpieces</span>
+                    <h2 class="title" id="signature-title">Customer <span>Favorites</span></h2>
+                    <p class="desc">A handpicked showcase of our award-winning signature dishes, praised for their artistic presentation and breathtaking textures.</p>
+                </div>
+
+                <div class="dishes-grid">
+                    <!-- Dish 1: FIXED BROKEN IMAGE -->
+                    <article class="dish-card reveal-on-scroll">
+                        <div class="dish-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=800&q=80" alt="Special Grilled Chicken seasoned with gold-dusted herbs" class="dish-img" loading="lazy">
+                            <span class="dish-badge">Signature</span>
+                            <button class="dish-favorites-btn" aria-label="Add Special Grilled Chicken to favorites" data-id="fav-chicken">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-rating" aria-label="5-star rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <h3 class="dish-name">Special Grilled Chicken</h3>
+                            <p class="dish-desc">Free-range tender chicken, slow-marinated in truffle herbs, grilled over cherry-wood charcoal, dusted with edible gold leaf.</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">₹1,250</span>
+                                <button class="add-to-cart-btn" onclick="addToCart('Special Grilled Chicken', 1250, 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=150&q=80')" aria-label="Add Special Grilled Chicken to cart">
+                                    Add to Cart <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Dish 2 -->
+                    <article class="dish-card reveal-on-scroll">
+                        <div class="dish-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Wood-fired artisanal cheese pizza" class="dish-img" loading="lazy">
+                            <span class="dish-badge">Artisanal</span>
+                            <button class="dish-favorites-btn" aria-label="Add Wood-Fired Pizza to favorites" data-id="fav-pizza">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-rating" aria-label="5-star rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <h3 class="dish-name">Wood-Fired Pizza</h3>
+                            <p class="dish-desc">Slow-fermented sourdough crust topped with San Marzano tomatoes, fresh house-crafted buffalo mozzarella, organic basil, and premium truffle oil drizzling.</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">₹950</span>
+                                <button class="add-to-cart-btn" onclick="addToCart('Wood-Fired Pizza', 950, 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=150&q=80')" aria-label="Add Wood-Fired Pizza to cart">
+                                    Add to Cart <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Dish 3 -->
+                    <article class="dish-card reveal-on-scroll">
+                        <div class="dish-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800&q=80" alt="Fragrant long-grain signature biryani" class="dish-img" loading="lazy">
+                            <span class="dish-badge">Royal</span>
+                            <button class="dish-favorites-btn" aria-label="Add Signature Biryani to favorites" data-id="fav-biryani">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-rating" aria-label="5-star rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <h3 class="dish-name">Signature Biryani</h3>
+                            <p class="dish-desc">Aged premium Basmati rice steam-cooked in saffron milk with tender premium lamb chops, rare royal spices, sealed in traditional clay pot oven.</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">₹1,450</span>
+                                <button class="add-to-cart-btn" onclick="addToCart('Signature Biryani', 1450, 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=150&q=80')" aria-label="Add Signature Biryani to cart">
+                                    Add to Cart <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Dish 4 -->
+                    <article class="dish-card reveal-on-scroll">
+                        <div class="dish-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Premium wagyu beef gourmet burger" class="dish-img" loading="lazy">
+                            <span class="dish-badge">Premium</span>
+                            <button class="dish-favorites-btn" aria-label="Add Gourmet Burger to favorites" data-id="fav-burger">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-rating" aria-label="5-star rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <h3 class="dish-name">Gourmet Burger</h3>
+                            <p class="dish-desc">Japanese Wagyu beef patty, matured golden Cheddar cheese, caramelized onion chutney, crispy pancetta, inside a toasted brioche gold-leaf bun.</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">₹1,150</span>
+                                <button class="add-to-cart-btn" onclick="addToCart('Gourmet Burger', 1150, 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=150&q=80')" aria-label="Add Gourmet Burger to cart">
+                                    Add to Cart <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Dish 5 -->
+                    <article class="dish-card reveal-on-scroll">
+                        <div class="dish-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80" alt="Asian noodles styled plate with gourmet proteins" class="dish-img" loading="lazy">
+                            <span class="dish-badge">Exotic</span>
+                            <button class="dish-favorites-btn" aria-label="Add Asian Delights to favorites" data-id="fav-asian">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-rating" aria-label="5-star rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <h3 class="dish-name">Asian Delights</h3>
+                            <p class="dish-desc">Artisanal egg noodles stir-fried in a rich black truffle and toasted sesame reduction with tiger prawns, wild forest shiitake, and organic pak choi.</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">₹1,350</span>
+                                <button class="add-to-cart-btn" onclick="addToCart('Asian Delights', 1350, 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=150&q=80')" aria-label="Add Asian Delights to cart">
+                                    Add to Cart <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Dish 6 -->
+                    <article class="dish-card reveal-on-scroll">
+                        <div class="dish-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Nutritious luxury green salad" class="dish-img" loading="lazy">
+                            <span class="dish-badge">Healthy</span>
+                            <button class="dish-favorites-btn" aria-label="Add Healthy Salads to favorites" data-id="fav-salad">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-rating" aria-label="5-star rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <h3 class="dish-name">Healthy Salads</h3>
+                            <p class="dish-desc">Crisp baby kale, roasted gold beets, honey-glazed heirloom tomatoes, sliced avocados, organic quinoa, crumbled goat cheese, drizzled with white balsamic glaze.</p>
+                            <div class="dish-footer">
+                                <span class="dish-price">₹750</span>
+                                <button class="add-to-cart-btn" onclick="addToCart('Healthy Salads', 750, 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=150&q=80')" aria-label="Add Healthy Salads to cart">
+                                    Add to Cart <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== INTERACTIVE MENU SECTION ========== -->
+        <section id="menu" class="menu-section" aria-labelledby="menu-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Gastronomic Selection</span>
+                    <h2 class="title" id="menu-title">Our Exquisite <span>Menu</span></h2>
+                    <p class="desc">Filter or search through our extensive high-end culinary catalogue. Mark items as your personal favorite for quick reference during booking.</p>
+                </div>
+
+                <!-- Menu Controls: Live Search & Category Tabs -->
+                <div class="menu-controls">
+                    <div class="menu-search-wrapper">
+                        <label for="menuSearchInput" class="sr-only" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0;">Search Menu Items</label>
+                        <i class="fa-solid fa-magnifying-glass menu-search-icon" aria-hidden="true"></i>
+                        <input type="text" id="menuSearchInput" class="menu-search-input" placeholder="Search by name, category, or ingredients...">
+                    </div>
+                    
+                    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+                        <button class="menu-tab active" role="tab" aria-selected="true" aria-controls="menu-items-container" data-filter="all">All Offerings</button>
+                        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="menu-items-container" data-filter="starters">Starters</button>
+                        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="menu-items-container" data-filter="main">Main Course</button>
+                        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="menu-items-container" data-filter="beverages">Beverages</button>
+                        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="menu-items-container" data-filter="desserts">Desserts</button>
+                    </div>
+                </div>
+
+                <!-- Menu Items Grid -->
+                <div class="menu-grid" id="menu-items-container">
+                    <!-- STARTERS -->
+                    <div class="menu-item-card reveal-on-scroll" data-category="starters">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Crispy Chicken
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Crispy Chicken" data-id="menu-crispy-chicken"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹650</span>
+                            </div>
+                            <p class="menu-item-desc">Tender free-range chicken fillets rolled in golden panko crumbs and flash-fried, served with home-made truffle honey glaze.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Crispy Chicken', 650, 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=150&q=80')" aria-label="Add Crispy Chicken to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="starters">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Paneer Tikka
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Paneer Tikka" data-id="menu-paneer-tikka"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹550</span>
+                            </div>
+                            <p class="menu-item-desc">House-pressed cottage cheese cubes char-broiled in traditional tandoor clay oven with organic peppers and mint yogurt relish.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Paneer Tikka', 550, 'https://images.unsplash.com/photo-1567184109890-9b25b378267e?auto=format&fit=crop&w=150&q=80')" aria-label="Add Paneer Tikka to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="starters">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Dragon Chicken
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Dragon Chicken" data-id="menu-dragon-chicken"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹680</span>
+                            </div>
+                            <p class="menu-item-desc">Crispy golden chicken strips tossed in a rich, sweet and fiery garlic sauce, garnished with toasted white sesame seeds and scallions.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Dragon Chicken', 680, 'https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=150&q=80')" aria-label="Add Dragon Chicken to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="starters">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    French Fries
+                                    <button class="menu-item-fav-btn" aria-label="Favorite French Fries" data-id="menu-french-fries"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹350</span>
+                            </div>
+                            <p class="menu-item-desc">Premium skin-on Russet potatoes double-cooked in peanut oil, lightly tossed with pure Maldon sea salt flakes and fine fresh rosemary.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('French Fries', 350, 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=150&q=80')" aria-label="Add French Fries to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- MAIN COURSE -->
+                    <div class="menu-item-card reveal-on-scroll" data-category="main">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Special Biryani
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Special Biryani" data-id="menu-special-biryani"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹1,450</span>
+                            </div>
+                            <p class="menu-item-desc">Traditional slow-cooked Basmati rice layered with juicy saffron-infused lamb chops, fried premium shallots, and fresh mint sprigs.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Special Biryani', 1450, 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=150&q=80')" aria-label="Add Special Biryani to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="main">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Butter Chicken
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Butter Chicken" data-id="menu-butter-chicken"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹1,150</span>
+                            </div>
+                            <p class="menu-item-desc">Tandoor-charred chicken strips simmered in our legendary velvety tomato, organic cashew cream, and golden butter gravy.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Butter Chicken', 1150, 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=150&q=80')" aria-label="Add Butter Chicken to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="main">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Paneer Butter Masala
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Paneer Butter Masala" data-id="menu-paneer-butter"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹950</span>
+                            </div>
+                            <p class="menu-item-desc">Mouth-watering fresh cottage cheese cubes cooked in a rich, buttery, medium-spiced tomato gravy under dried fenugreek infusion.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Paneer Butter Masala', 950, 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=150&q=80')" aria-label="Add Paneer Butter Masala to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="main">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Fried Rice & Noodles
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Fried Rice & Noodles" data-id="menu-fried-rice"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹850</span>
+                            </div>
+                            <p class="menu-item-desc">A premium combination of wok-fried jasmine rice or organic hand-pulled noodles with fresh exotic farm greens and house soy.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Fried Rice & Noodles', 850, 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=150&q=80')" aria-label="Add Fried Rice & Noodles to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- BEVERAGES -->
+                    <div class="menu-item-card reveal-on-scroll" data-category="beverages">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Cold Coffee
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Cold Coffee" data-id="menu-cold-coffee"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹380</span>
+                            </div>
+                            <p class="menu-item-desc">Slow-extracted Arabica espresso whipped cold with premium organic milk and a velvety scoop of dark chocolate gelato.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Cold Coffee', 380, 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=150&q=80')" aria-label="Add Cold Coffee to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="beverages">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Mojitos
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Mojitos" data-id="menu-mojito"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹320</span>
+                            </div>
+                            <p class="menu-item-desc">Crushed sweet garden mint leaves, muddled organic Key lime wedges, sparkling tonic water, and a dash of pure sugar cane nectar.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Mojitos', 320, 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=150&q=80')" aria-label="Add Mojitos to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="beverages">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Fresh Juices
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Fresh Juices" data-id="menu-fresh-juice"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹280</span>
+                            </div>
+                            <p class="menu-item-desc">Pure cold-pressed juices sourced from local orchards (Options: Sanguine Orange, Sweet Pomegranate, or Green Orchard Apple).</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Fresh Juices', 280, 'https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=150&q=80')" aria-label="Add Fresh Juices to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="beverages">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Milkshakes
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Milkshakes" data-id="menu-milkshake"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹420</span>
+                            </div>
+                            <p class="menu-item-desc">Creamy, rich shakes whipped with Madagascar vanilla pod bean ice cream and premium organic milk (Flavor: Belgian Chocolate, Salted Caramel).</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Milkshakes', 420, 'https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=150&q=80')" aria-label="Add Milkshakes to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- DESSERTS -->
+                    <div class="menu-item-card reveal-on-scroll" data-category="desserts">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Brownie with Ice Cream
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Brownie" data-id="menu-brownie"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹480</span>
+                            </div>
+                            <p class="menu-item-desc">Warm fudgy dark Belgian chocolate brownie loaded with toasted pecans, topped with a scoop of our house Madagascar vanilla pod gelato.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Brownie with Ice Cream', 480, 'https://images.unsplash.com/photo-1564355808539-22fda35bed7e?auto=format&fit=crop&w=150&q=80')" aria-label="Add Brownie with Ice Cream to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="desserts">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Cheesecake
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Cheesecake" data-id="menu-cheesecake"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹550</span>
+                            </div>
+                            <p class="menu-item-desc">New York baked style cheesecake with a rich graham cracker crust base, finished with a fresh coulis of sweet wild forest berries.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Cheesecake', 550, 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=150&q=80')" aria-label="Add Cheesecake to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="desserts">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Pastries
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Pastries" data-id="menu-pastries"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹380</span>
+                            </div>
+                            <p class="menu-item-desc">Flaky, butter-rich French puff pastries filled with custom flavors (Pistachio cream, dark almond chocolate praline, seasonal custard).</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Pastries', 380, 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=150&q=80')" aria-label="Add Pastries to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card reveal-on-scroll" data-category="desserts">
+                        <div class="menu-item-details">
+                            <div class="menu-item-top">
+                                <h3 class="menu-item-title">
+                                    Chocolate Lava Cake
+                                    <button class="menu-item-fav-btn" aria-label="Favorite Lava Cake" data-id="menu-lava-cake"><i class="fa-regular fa-heart"></i></button>
+                                </h3>
+                                <span class="menu-item-divider" aria-hidden="true"></span>
+                                <span class="menu-item-price">₹520</span>
+                            </div>
+                            <p class="menu-item-desc">Baked chocolate sponge soufflé with a molten, warm center of rich single-origin Venezuelan chocolate, dusted with powdered gold sugar.</p>
+                        </div>
+                        <div class="menu-item-actions">
+                            <button class="menu-item-cart-btn" onclick="addToCart('Chocolate Lava Cake', 520, 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=150&q=80')" aria-label="Add Chocolate Lava Cake to cart"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== AMBIENCE GALLERY SECTION ========== -->
+        <section id="gallery" class="gallery-section" aria-labelledby="gallery-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">A Place to Relax & Celebrate</span>
+                    <h2 class="title" id="gallery-title">Aesthetic <span>Ambience</span></h2>
+                    <p class="desc">Take a cinematic visual tour of Veda Restaurant. Explore our premium modern interiors, family dining rooms, private party halls, and fresh chef creations.</p>
+                </div>
+
+                <!-- Gallery Filtering Controls -->
+                <div class="gallery-categories" role="tablist" aria-label="Gallery categories">
+                    <button class="gallery-tab active" role="tab" aria-selected="true" data-filter="all">All Photos</button>
+                    <button class="gallery-tab" role="tab" aria-selected="false" data-filter="food">Gourmet Food</button>
+                    <button class="gallery-tab" role="tab" aria-selected="false" data-filter="interior">Elegant Interiors</button>
+                    <button class="gallery-tab" role="tab" aria-selected="false" data-filter="family">Family Dining</button>
+                    <button class="gallery-tab" role="tab" aria-selected="false" data-filter="party">Private Parties</button>
+                    <button class="gallery-tab" role="tab" aria-selected="false" data-filter="outdoor">Outdoor Seating</button>
+                    <button class="gallery-tab" role="tab" aria-selected="false" data-filter="chef">Chef Specials</button>
+                </div>
+
+                <!-- Masonry Grid -->
+                <div class="gallery-grid reveal-on-scroll" id="galleryGrid">
+                    <!-- Item 1: Food -->
+                    <div class="gallery-item" data-category="food" role="button" aria-label="View large photo of chef plating food">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Exquisite French Michelin star culinary presentation" class="gallery-img" loading="lazy">
+                        </div>
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Gourmet Food</span>
+                            <h3 class="gallery-item-title">Exquisite Plating</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Interior -->
+                    <div class="gallery-item" data-category="interior" role="button" aria-label="View large photo of modern luxury dining area">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Luxurious dining hall with gold chandelier lights" class="gallery-img" loading="lazy">
+                        </div>
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Elegant Interiors</span>
+                            <h3 class="gallery-item-title">Imperial Dining Room</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Family -->
+                    <div class="gallery-item" data-category="family" role="button" aria-label="View large photo of family dining setup">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=80" alt="Spacious warm family dining table setup" class="gallery-img" loading="lazy">
+                        </div>
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Family Dining</span>
+                            <h3 class="gallery-item-title">Warm Gatherings</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Party -->
+                    <div class="gallery-item" data-category="party" role="button" aria-label="View large photo of private party champagne toast setup">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" alt="Champagne flutes lined up for a private corporate event" class="gallery-img" loading="lazy">
+                        </div>
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Private Parties</span>
+                            <h3 class="gallery-item-title">Bespoke Celebrations</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Outdoor -->
+                    <div class="gallery-item" data-category="outdoor" role="button" aria-label="View large photo of romantic outdoor dining terrace">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&w=800&q=80" alt="Sunset dining terrace overlooking green gardens" class="gallery-img" loading="lazy">
+                        </div>
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Outdoor Seating</span>
+                            <h3 class="gallery-item-title">Al Fresco Terrace</h3>
+                        </div>
+                    </div>
+
+                    <!-- Item 6: Chef FIXED BROKEN IMAGE -->
+                    <div class="gallery-item" data-category="chef" role="button" aria-label="View large photo of sous-chef placing garnish on hot steak">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1541614101331-1a5a3a194e92?auto=format&fit=crop&w=800&q=80" alt="Professional kitchen chef checking meal details" class="gallery-img" loading="lazy">
+                        </div>
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-category">Chef Specials</span>
+                            <h3 class="gallery-item-title">Kitchen Craftsmanship</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== LIGHTBOX MODAL PREVIEW ========== -->
+        <div id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Lightbox photo preview">
+            <span class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox Modal">&times;</span>
+            <button class="lightbox-btn lightbox-prev" id="lightboxPrev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="lightbox-content-wrapper">
+                <img src="" alt="" class="lightbox-img" id="lightboxImg">
+                <div class="lightbox-caption" id="lightboxCaption"></div>
+                <div class="lightbox-category" id="lightboxCategory"></div>
+            </div>
+            
+            <button class="lightbox-btn lightbox-next" id="lightboxNext" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <!-- ========== WHY CHOOSE US SECTION ========== -->
+        <section id="why-us" class="why-us" aria-labelledby="why-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Our Commitment</span>
+                    <h2 class="title" id="why-title">Why Dine At <span>Veda?</span></h2>
+                    <p class="desc">We strive to transcend standard expectations, executing absolute perfection in every dish, touchpoint, and interaction.</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card reveal-on-scroll">
+                        <div class="why-icon" aria-hidden="true"><i class="fa-solid fa-carrot"></i></div>
+                        <h3>Fresh Ingredients</h3>
+                        <p>We believe great cuisine starts at the soil. Over 95% of our vegetables, herbs, and dairy items are sourced locally, organically, and prepared fresh daily.</p>
+                    </div>
+
+                    <div class="why-card reveal-on-scroll">
+                        <div class="why-icon" aria-hidden="true"><i class="fa-solid fa-user-ninja"></i></div>
+                        <h3>Experienced Chefs</h3>
+                        <p>Our kitchen is headed by award-winning culinary maestros with global Michelin-star backgrounds, pushing gastronomic boundaries to compose culinary poetry.</p>
+                    </div>
+
+                    <div class="why-card reveal-on-scroll">
+                        <div class="why-icon" aria-hidden="true"><i class="fa-solid fa-chair"></i></div>
+                        <h3>Comfortable Ambience</h3>
+                        <p>Thoughtfully sculpted by leading acoustic and interior designers to provide a peaceful, luxurious private setting optimized for conversation and comfort.</p>
+                    </div>
+
+                    <div class="why-card reveal-on-scroll">
+                        <div class="why-icon" aria-hidden="true"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Fast Service</h3>
+                        <p>We respect the value of your time. Our kitchen integrates cutting-edge logistics keeping waiting periods remarkably minimal, while preserving elite standards.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EVENTS & CELEBRATIONS SECTION ========== -->
+        <section id="events" class="events-section" aria-labelledby="events-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Bespoke Functions</span>
+                    <h2 class="title" id="events-title">Celebrate <span>With Us</span></h2>
+                    <p class="desc">Whether hosting a majestic corporate symposium or an intimate milestone family celebration, we curate catering, music, and thematic layouts around you.</p>
+                </div>
+
+                <div class="events-grid">
+                    <!-- Event 1 -->
+                    <article class="event-card reveal-on-scroll">
+                        <div class="event-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=80" alt="Beautiful candlelit birthday dining layout" class="event-img" loading="lazy">
+                        </div>
+                        <div class="event-card-body">
+                            <h3>Birthdays & Anniversaries</h3>
+                            <p>Make your special milestones historic. Includes custom master pastry baking, table decoration, personalized menus, and elegant violin performance option.</p>
+                            <a href="#reservation" class="btn btn-gold-border" onclick="prefillOccasion('celebration')">Book Celebration</a>
+                        </div>
+                    </article>
+
+                    <!-- Event 2 -->
+                    <article class="event-card reveal-on-scroll">
+                        <div class="event-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Long tables ready for high-end corporate banquet" class="event-img" loading="lazy">
+                        </div>
+                        <div class="event-card-body">
+                            <h3>Corporate Gatherings</h3>
+                            <p>Impress key partners and reward hard-working colleagues. Providing high-speed Wi-Fi, audio-visual support, premium acoustic setups, and customizable buffet choices.</p>
+                            <a href="#reservation" class="btn btn-gold-border" onclick="prefillOccasion('business')">Book Corporate</a>
+                        </div>
+                    </article>
+
+                    <!-- Event 3 -->
+                    <article class="event-card reveal-on-scroll">
+                        <div class="event-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" alt="Romantic champagne dinner for private dining" class="event-img" loading="lazy">
+                        </div>
+                        <div class="event-card-body">
+                            <h3>Private Fine Dining</h3>
+                            <p>For intimate occasions where absolute seclusion is demanded. Access our hidden imperial lounge, curated with dedicated waiters and custom seven-course degustation menus.</p>
+                            <a href="#reservation" class="btn btn-gold-border" onclick="prefillOccasion('casual')">Book Private Table</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SPECIAL OFFERS SECTION ========== -->
+        <section id="offers" class="promo-section" aria-labelledby="offers-title">
+            <div class="container">
+                <div class="promo-wrapper reveal-on-scroll">
+                    <!-- Left Photo visual -->
+                    <div class="promo-visuals">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Gourmet sharing combo spread of multiple fusion items" class="promo-img" loading="lazy">
+                        <span class="promo-badge">Limited Time Only</span>
+                    </div>
+
+                    <!-- Right Offer Content -->
+                    <div class="promo-content">
+                        <h2 class="promo-title" id="offers-title">Weekend <span>Family Combo</span></h2>
+                        <p class="promo-desc">Indulge in a royal five-course culinary feast featuring our iconic grilled tandoori delights, wood-fired artisan pizza, signature saffron lamb biryani, cold beverage selections, and molten dark chocolate lava desserts. Perfect for 4–6 family members.</p>
+                        
+                        <!-- Functioning live countdown timer -->
+                        <div class="countdown-container" id="offerCountdown" data-end-time="2026-06-07T23:59:59">
+                            <div class="countdown-box">
+                                <div class="countdown-value" id="days">05</div>
+                                <div class="countdown-label">Days</div>
+                            </div>
+                            <div class="countdown-box">
+                                <div class="countdown-value" id="hours">12</div>
+                                <div class="countdown-label">Hrs</div>
+                            </div>
+                            <div class="countdown-box">
+                                <div class="countdown-value" id="minutes">45</div>
+                                <div class="countdown-label">Min</div>
+                            </div>
+                            <div class="countdown-box">
+                                <div class="countdown-value" id="seconds">30</div>
+                                <div class="countdown-label">Sec</div>
+                            </div>
+                        </div>
+
+                        <a href="#reservation" class="btn btn-primary" onclick="addComboToRequest()">Book Offer Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CUSTOMER REVIEWS SECTION ========== -->
+        <section id="reviews" class="reviews-section" aria-labelledby="reviews-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Guest Reviews</span>
+                    <h2 class="title" id="reviews-title">What Our Guests <span>Say</span></h2>
+                    <p class="desc">A selection of recent glowing reviews and feedback submitted by food critics and regular guests dining at Veda Restaurant.</p>
+                </div>
+
+                <div class="carousel-container">
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track" id="reviewsCarouselTrack">
+                            <!-- Review 1 -->
+                            <div class="carousel-slide active" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                                <div class="review-glass-card">
+                                    <div class="review-stars-display" aria-label="5 stars rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="review-quote">"The Special Grilled Chicken is simply sublime. Edible gold dust aside, the depth of truffle herb marinade is remarkable. Coupled with modern glassmorphism interior lighting, it represents an absolute world-class dining experience in town."</p>
+                                    <div class="review-author-meta">
+                                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Sarah Johnson" class="review-avatar">
+                                        <span class="review-author-name">Sarah Johnson</span>
+                                        <span class="review-author-role">Gastronomist & Columnist</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Review 2 -->
+                            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                                <div class="review-glass-card">
+                                    <div class="review-stars-display" aria-label="5 stars rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="review-quote">"Extraordinary tandoor smoke quality on the signature saffron lamb biryani. The level of intuitive service was magnificent. The team noticed my allergy alert instantly and adapted our private menu perfectly. Simply unmatched."</p>
+                                    <div class="review-author-meta">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Michael Chen" class="review-avatar">
+                                        <span class="review-author-name">Michael Chen</span>
+                                        <span class="review-author-role">Regular Guest & Investor</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Review 3 -->
+                            <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                                <div class="review-glass-card">
+                                    <div class="review-stars-display" aria-label="5 stars rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="review-quote">"Perfect location for family celebration dinners. The custom birthday cake Veda's pastry chef created for my mother was a masterpiece. The staff treated us like royalty. We highly recommend booking a window table in advance!"</p>
+                                    <div class="review-author-meta">
+                                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Priya Sharma" class="review-avatar">
+                                        <span class="review-author-name">Priya Sharma</span>
+                                        <span class="review-author-role">Food Enthusiast</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide arrows -->
+                    <button class="carousel-btn carousel-btn-prev" id="carouselPrev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left-long"></i></button>
+                    <button class="carousel-btn carousel-btn-next" id="carouselNext" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right-long"></i></button>
+
+                    <!-- Dot navigators -->
+                    <div class="carousel-dots" id="carouselDots" role="group" aria-label="Testimonial navigation dots">
+                        <span class="carousel-dot active" role="button" aria-label="View testimonial 1 of 3" data-slide="0"></span>
+                        <span class="carousel-dot" role="button" aria-label="View testimonial 2 of 3" data-slide="1"></span>
+                        <span class="carousel-dot" role="button" aria-label="View testimonial 3 of 3" data-slide="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== RESERVATION SECTION ========== -->
+        <section id="reservation" class="reservation-section" aria-labelledby="booking-title">
+            <div class="container">
+                <div class="reservation-container reveal-on-scroll" id="bookingCard">
+                    <div class="reservation-form-header">
+                        <h2 id="booking-title">Book Your <span>Table</span></h2>
+                        <p>Plan a stunning culinary evening. Fill out details to trigger immediate booking validation.</p>
+                    </div>
+
+                    <div class="reservation-form-body">
+                        <form id="vedaResForm" class="res-form" novalidate>
+                            <!-- Full name -->
+                            <div class="res-form-group">
+                                <label for="resName" class="res-form-label">Full Name *</label>
+                                <input type="text" id="resName" class="res-form-input" placeholder="e.g. Sarah Johnson" required>
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.75rem; display: none;">Please enter your full name.</span>
+                            </div>
+
+                            <!-- Mobile phone -->
+                            <div class="res-form-group">
+                                <label for="resPhone" class="res-form-label">Mobile Number *</label>
+                                <input type="tel" id="resPhone" class="res-form-input" placeholder="e.g. +91 98765 43210" required>
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.75rem; display: none;">Please provide a valid mobile number.</span>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="res-form-group">
+                                <label for="resEmail" class="res-form-label">Email Address *</label>
+                                <input type="email" id="resEmail" class="res-form-input" placeholder="e.g. sarah@example.com" required>
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.75rem; display: none;">Please enter a valid email address.</span>
+                            </div>
+
+                            <!-- Guests count selection -->
+                            <div class="res-form-group">
+                                <label for="resGuests" class="res-form-label">Number of Guests *</label>
+                                <select id="resGuests" class="res-form-input" required>
+                                    <option value="" disabled selected>Select size...</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6 Guests</option>
+                                    <option value="7+">7+ Guests</option>
+                                </select>
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.75rem; display: none;">Please select the number of guests.</span>
+                            </div>
+
+                            <!-- Booking Date -->
+                            <div class="res-form-group">
+                                <label for="resDate" class="res-form-label">Reservation Date *</label>
+                                <input type="date" id="resDate" class="res-form-input" required>
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.75rem; display: none;">Please choose a valid future date.</span>
+                            </div>
+
+                            <!-- Booking Time -->
+                            <div class="res-form-group">
+                                <label for="resTime" class="res-form-label">Reservation Time *</label>
+                                <select id="resTime" class="res-form-input" required>
+                                    <option value="" disabled selected>Select dining slot...</option>
+                                    <option value="12:00 PM">Lunch — 12:00 PM</option>
+                                    <option value="01:30 PM">Lunch — 01:30 PM</option>
+                                    <option value="03:00 PM">Lunch — 03:00 PM</option>
+                                    <option value="07:00 PM">Dinner — 07:00 PM</option>
+                                    <option value="08:30 PM">Dinner — 08:30 PM</option>
+                                    <option value="10:00 PM">Dinner — 10:00 PM</option>
+                                </select>
+                                <span class="error-msg" style="color: #e74c3c; font-size: 0.75rem; display: none;">Please choose a dining slot.</span>
+                            </div>
+
+                            <!-- Occasion selection -->
+                            <div class="res-form-group full-width">
+                                <label for="resOccasion" class="res-form-label">Special Occasion</label>
+                                <select id="resOccasion" class="res-form-input">
+                                    <option value="" disabled selected>Select occasion...</option>
+                                    <option value="casual">Casual Dining</option>
+                                    <option value="celebration">Birthday/Anniversary Anniversary</option>
+                                    <option value="business">Business Meeting</option>
+                                    <option value="other">Special Occasion</option>
+                                </select>
+                            </div>
+
+                            <!-- Special requests text field -->
+                            <div class="res-form-group full-width">
+                                <label for="resRequests" class="res-form-label">Special Requests (Allergies, Seating Preference)</label>
+                                <textarea id="resRequests" class="res-form-input" placeholder="Please list any allergies, food dietary requests, or window seating preferences here..."></textarea>
+                            </div>
+
+                            <!-- Interactive triggers -->
+                            <div class="res-booking-options">
+                                <button type="submit" class="btn btn-primary res-submit-btn"><i class="fa-solid fa-calendar-check"></i> Book Online</button>
+                                <button type="button" class="btn btn-gold-border res-submit-btn" onclick="triggerWhatsAppBooking()"><i class="fa-brands fa-whatsapp"></i> Book via WhatsApp</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SUCCESS SCREEN MODAL ========== -->
+        <div id="resSuccessModal" class="res-success-modal" role="dialog" aria-modal="true" aria-label="Reservation Success Notification">
+            <div class="success-modal-card">
+                <div class="success-icon-wrapper" aria-hidden="true"><i class="fa-solid fa-check"></i></div>
+                <h3 class="success-title">Table Reserved!</h3>
+                <p class="success-desc" id="successModalText">Thank you Sarah Johnson. Your booking requests at Veda Restaurant for 4 guests on 2026-06-03 at 08:30 PM has been locked into our registry. A detailed email and SMS confirmation is being delivered to you.</p>
+                <button type="button" class="btn btn-primary" onclick="closeSuccessModal()">Perfect, Thank You</button>
+            </div>
+        </div>
+
+        <!-- ========== INSTAGRAM FEED SECTION ========== -->
+        <section class="instagram-section" aria-label="Social Media Feed Showcase">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Social Gallery</span>
+                    <h2 class="title">Join Us On <span>Instagram</span></h2>
+                    <p class="desc">Follow <a href="https://instagram.com/vedarestaurant" target="_blank" style="color: var(--primary-gold); font-weight: 500;">@VedaRestaurant</a> for real-time behind-the-scenes plating clips, limited-edition chef special announcements, and weekend discounts.</p>
+                </div>
+
+                <div class="instagram-grid reveal-on-scroll" id="instaGrid">
+                    <!-- Post 1 -->
+                    <div class="instagram-card" onclick="window.open('https://instagram.com', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=500&q=80" alt="Avocado toast platter on Instagram" loading="lazy">
+                        <div class="instagram-overlay">
+                            <span class="instagram-icon"><i class="fa-regular fa-heart"></i> 1.2K</span>
+                            <span class="instagram-icon"><i class="fa-regular fa-comment"></i> 84</span>
+                        </div>
+                    </div>
+
+                    <!-- Post 2 -->
+                    <div class="instagram-card" onclick="window.open('https://instagram.com', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=500&q=80" alt="Gourmet French toast on Instagram" loading="lazy">
+                        <div class="instagram-overlay">
+                            <span class="instagram-icon"><i class="fa-regular fa-heart"></i> 950</span>
+                            <span class="instagram-icon"><i class="fa-regular fa-comment"></i> 42</span>
+                        </div>
+                    </div>
+
+                    <!-- Post 3 -->
+                    <div class="instagram-card" onclick="window.open('https://instagram.com', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=500&q=80" alt="Pasta salad on Instagram" loading="lazy">
+                        <div class="instagram-overlay">
+                            <span class="instagram-icon"><i class="fa-regular fa-heart"></i> 2.4K</span>
+                            <span class="instagram-icon"><i class="fa-regular fa-comment"></i> 112</span>
+                        </div>
+                    </div>
+
+                    <!-- Post 4 -->
+                    <div class="instagram-card" onclick="window.open('https://instagram.com', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=500&q=80" alt="Waffles stack dish on Instagram" loading="lazy">
+                        <div class="instagram-overlay">
+                            <span class="instagram-icon"><i class="fa-regular fa-heart"></i> 1.8K</span>
+                            <span class="instagram-icon"><i class="fa-regular fa-comment"></i> 56</span>
+                        </div>
+                    </div>
+
+                    <!-- Post 5 -->
+                    <div class="instagram-card" onclick="window.open('https://instagram.com', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=500&q=80" alt="Hot soup bowl on Instagram" loading="lazy">
+                        <div class="instagram-overlay">
+                            <span class="instagram-icon"><i class="fa-regular fa-heart"></i> 1.5K</span>
+                            <span class="instagram-icon"><i class="fa-regular fa-comment"></i> 90</span>
+                        </div>
+                    </div>
+
+                    <!-- Post 6 -->
+                    <div class="instagram-card" onclick="window.open('https://instagram.com', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=500&q=80" alt="Healthy gourmet lunch on Instagram" loading="lazy">
+                        <div class="instagram-overlay">
+                            <span class="instagram-icon"><i class="fa-regular fa-heart"></i> 3.1K</span>
+                            <span class="instagram-icon"><i class="fa-regular fa-comment"></i> 210</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="instagram-follow-wrapper">
+                    <a href="https://instagram.com/vedarestaurant" target="_blank" class="btn btn-primary instagram-follow-btn"><i class="fa-brands fa-instagram"></i> Follow @VedaRestaurant</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT & DIRECTIONS SECTION ========== -->
+        <section id="contact" class="contact-section" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="section-header" style="margin-bottom: 50px;">
+                    <span class="subtitle">Get in Touch</span>
+                    <h2 class="title" id="contact-title">Contact & <span>Directions</span></h2>
+                    <p class="desc">We are positioned in the heart of Culinary district. Find our address, phone lines, email addresses, and operating hours details.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Address -->
+                    <div class="contact-card reveal-on-scroll">
+                        <div class="contact-card-icon" aria-hidden="true"><i class="fa-solid fa-map-pin"></i></div>
+                        <h3>Our Location</h3>
+                        <p>123 Food Street, Culinary City, CC 12345</p>
+                        <a href="https://maps.google.com" target="_blank" class="btn-gold-border" style="margin-top: 15px; padding: 6px 16px; font-size: 0.75rem; font-weight: 500; letter-spacing: 1px;">Get Directions</a>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="contact-card reveal-on-scroll">
+                        <div class="contact-card-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></div>
+                        <h3>Call Us Directly</h3>
+                        <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                        <p><a href="tel:+919876543211">+91 98765 43211</a></p>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="contact-card reveal-on-scroll">
+                        <div class="contact-card-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div>
+                        <h3>Email Inquiries</h3>
+                        <p><a href="mailto:info@vedarestaurant.com">info@vedarestaurant.com</a></p>
+                        <p><a href="mailto:reservations@vedarestaurant.com">reservations@vedarestaurant.com</a></p>
+                    </div>
+
+                    <!-- Hours -->
+                    <div class="contact-card reveal-on-scroll">
+                        <div class="contact-card-icon" aria-hidden="true"><i class="fa-solid fa-clock"></i></div>
+                        <h3>Operating Hours</h3>
+                        <p>Monday — Friday: 11:00 AM – 11:00 PM</p>
+                        <p>Saturday — Sunday: 10:00 AM – 11:30 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Maps frame (Designed Dark, styled inside viewport) -->
+            <div class="map-outer-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.1234567890!2d-74.0060!3d40.7128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjAiTiA3NMK0MDAnMjEuNiJX!5e0!3m2!1sen!2s" class="map-iframe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Map showing Veda Restaurant location at 123 Food Street"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== EDITORIAL FOOTER ========== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-top">
+                <!-- Col 1: About Veda -->
+                <div class="footer-about-col">
+                    <div class="footer-logo">
+                        <h3 class="logo-text" style="font-size: 2.2rem; color: var(--primary-gold);">VEDA<span>.</span></h3>
+                        <div class="logo-subtitle" style="font-size: 0.7rem; letter-spacing: 2px;">Haute Cuisine</div>
+                    </div>
+                    <p>Composed to provide an ultra-premium, Michelin-caliber dining environment where exceptional culinary masterworks meet warm hospitality.</p>
+                    <div class="footer-social-links">
+                        <a href="https://instagram.com" target="_blank" class="footer-social-icon" aria-label="Instagram Page"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="footer-social-icon" aria-label="Facebook Page"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="footer-social-icon" aria-label="Twitter Page"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="footer-social-icon" aria-label="YouTube Page"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigation Links -->
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About Veda</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Guest Reviews</a></li>
+                        <li><a href="#reservation">Table Reservation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Newsletter form -->
+                <div class="footer-newsletter-col">
+                    <h4>Veda Newsletter</h4>
+                    <p>Subscribe to receive notifications for seasonal degustation dinners, special chef menu previews, and weekend discount codes.</p>
+                    <form class="footer-newsletter-form" onsubmit="event.preventDefault(); subscribeNewsletterForm()">
+                        <label for="newsletterEmail" class="sr-only" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0;">Email address for newsletter</label>
+                        <input type="email" id="newsletterEmail" class="footer-newsletter-input" placeholder="Enter your email address..." required>
+                        <button type="submit" class="footer-newsletter-submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom panel -->
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; <span id="currentYear">2026</span> Veda Restaurant. Created with premium craftsmanship. All Rights Reserved. | <a href="#" style="color: var(--text-muted);">Privacy Policy</a></p>
+                </div>
+                <div class="footer-tagline">
+                    Serving Happiness, One Plate at a Time
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SHOPPING CART DRAWER ========== -->
+    <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+    <div class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+        <div class="cart-drawer-header">
+            <h3 id="cartDrawerTitle">Your <span>Gastronomic Order</span></h3>
+            <button class="cart-drawer-close" id="cartDrawerClose" aria-label="Close Shopping Cart">&times;</button>
+        </div>
+        <div class="cart-drawer-body" id="cartItemsList">
+            <!-- Dynamic Cart Items Rendered Here -->
+            <div class="cart-empty-state">
+                <i class="fa-solid fa-cookie-bite cart-empty-icon"></i>
+                <p>Your culinary selection is empty.</p>
+                <p class="sub-text">Browse our menu and add fine gourmet selections to your table request.</p>
+            </div>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-summary-row">
+                <span>Subtotal Amount</span>
+                <span class="cart-total-price" id="cartTotalAmount">₹0</span>
+            </div>
+            <button class="btn btn-primary cart-checkout-btn" id="cartCheckoutBtn">Confirm Order & Book Table</button>
+        </div>
+    </div>
+
+    <!-- ========== BACK TO TOP BUTTON ========== -->
+    <button id="backToTop" aria-label="Scroll back to top of the page"><i class="fa-solid fa-arrow-up-long"></i></button>
+
+    <!-- ========== FLOATING WHATSAPP BUTTON ========== -->
+    <div class="whatsapp-floating-btn" onclick="triggerFloatingWhatsApp()" role="button" aria-label="Book a table immediately via WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <div class="whatsapp-pulse"></div>
+    </div>
+
+    <!-- Script Entry point -->
+    <script src="script.js"></script>
+</body>
+</html>
